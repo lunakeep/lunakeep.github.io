@@ -19,7 +19,7 @@
 <link rel="icon" href="/favicon.png?v=8b24f54a6ea0">
 <link rel="apple-touch-icon" href="/apple-touch-icon.png?v=8b24f54a6ea0">
 <script src="/assets/language.js?v=e795336e3121"></script>
-<link rel="stylesheet" href="/assets/style.css?v=a89b2d217dcf">
+<link rel="stylesheet" href="/assets/style.css?v=0395abfeed39">
 </head>
 <body>
 <div class="wrap">
@@ -28,40 +28,132 @@
         <nav aria-label="主要導覽與語言"><a href="/zh/privacy/">隱私權政策</a><a href="/zh/support/">支援</a><a href="/?lang=en" lang="en" hreflang="en" data-language="en" aria-label="Switch to English">English</a></nav>
     </header>
     <main>
-<section class="hero">
-                <img class="icon" src="/icon.png" alt="Luna Keep App 圖示">
-                <h1>Luna Keep</h1>
-                <p class="tagline">在你的 iPhone 上私密記錄並了解你的月經週期、體溫變化與排卵試紙照片——免帳號、無伺服器。</p>
-                <span class="pill">即將在 App Store 上架</span>
-                <p class="hero-meta">支援 iPhone · iOS 26 以上 · 英文與繁體中文</p>
-            </section>
+        <section class="hero">
+            <img class="icon" src="/icon.png" alt="Luna Keep App 圖示">
+            <h1>Luna Keep</h1>
+            <p class="tagline">在你的 iPhone 上私密記錄並了解你的月經週期、體溫變化與排卵試紙照片——免帳號、無伺服器。</p>
+            <span class="pill">即將在 App Store 上架</span>
+            <p class="hero-meta">支援 iPhone · iOS 26 以上 · 英文與繁體中文</p>
+        </section>
 
-            <section class="features" aria-label="功能特色">
-                <div class="feature">
-                    <h3>一張圖，看懂你的週期</h3>
-                    <p>將 Apple Watch 手腕溫度或基礎體溫計紀錄，與 LH 結果、經期及選擇記錄的親密時光放在同一張互動圖表。拖曳即可查看每天的資訊，並依公開的 3-over-6 體溫規則繪製覆蓋線、標示持續升溫變化。</p>
+        <section class="features" aria-label="功能特色">
+            <div class="feature">
+                <div class="feature-vignette" aria-hidden="true">
+                    <svg viewBox="0 0 260 84" fill="none" focusable="false">
+                        <rect x="44" y="9" width="172" height="66" rx="14" fill="var(--surface)" stroke="var(--border)"/>
+                        <circle cx="72" cy="34" r="13" stroke="var(--rose-soft)" stroke-width="4.5"/>
+                        <path d="M72 21 A13 13 0 0 1 84.5 30" stroke="var(--rose-bar)" stroke-width="4.5" stroke-linecap="round"/>
+                        <path d="M84.5 36 A13 13 0 0 1 73 47" stroke="var(--apricot-bar)" stroke-width="4.5" stroke-linecap="round"/>
+                        <path d="M68 46.4 A13 13 0 0 1 60 31" stroke="var(--lavender-bar)" stroke-width="4.5" stroke-linecap="round"/>
+                        <rect x="98" y="23" width="54" height="9" rx="4.5" fill="var(--rose-soft)"/>
+                        <rect x="98" y="36" width="98" height="7" rx="3.5" fill="var(--accent-soft)"/>
+                        <rect x="64" y="52" width="132" height="16" rx="8" fill="var(--accent-soft)" stroke="var(--border)"/>
+                        <rect x="70" y="55" width="28" height="10" rx="5" fill="var(--rose-soft)"/>
+                        <circle cx="84" cy="60" r="2.6" fill="var(--rose)"/>
+                        <circle cx="116" cy="60" r="2.4" fill="var(--muted)" fill-opacity="0.55"/>
+                        <circle cx="144" cy="60" r="2.4" fill="var(--muted)" fill-opacity="0.55"/>
+                        <circle cx="172" cy="60" r="2.4" fill="var(--muted)" fill-opacity="0.55"/>
+                    </svg>
                 </div>
-                <div class="feature">
-                    <h3>私密記錄，清楚比較排卵試紙</h3>
-                    <p>拍攝或匯入 LH 排卵試紙照片，透過對齊輔助線與直向排列比較 T／C 線，點開放大，也能切換有照片的週期。T/C 比值僅供視覺參考；LH 訊號採用你記錄的結果，照片比值不會改變週期估算。照片私密儲存在 App 內，可納入選擇開啟的加密備份，不另存到系統相簿。</p>
+                <h3>原生 iOS 質感，介面純淨</h3>
+                <p>專為 iPhone 打造的原生 iOS 介面，支援深淺外觀與柔和色彩，操作流暢自然，就像系統內建一樣順手。</p>
+            </div>
+            <div class="feature">
+                <div class="feature-vignette" aria-hidden="true">
+                    <svg viewBox="0 0 260 84" fill="none" focusable="false">
+                        <rect x="52" y="14" width="156" height="56" rx="14" fill="var(--apricot-soft)" stroke="var(--border)"/>
+                        <circle cx="75" cy="34" r="8.5" fill="var(--surface)"/>
+                        <path d="M71.5 34 L74 36.5 L78.8 31.5" stroke="var(--apricot)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                        <rect x="92" y="27.5" width="76" height="7" rx="3.5" fill="var(--apricot)" fill-opacity="0.72"/>
+                        <rect x="92" y="39" width="52" height="5.5" rx="2.75" fill="var(--apricot)" fill-opacity="0.34"/>
+                        <rect x="66" y="53" width="128" height="6.5" rx="3.25" fill="var(--surface)" fill-opacity="0.88"/>
+                    </svg>
                 </div>
-                <div class="feature">
-                    <h3>固定規則把關的白話整理</h3>
-                    <p>所有週期天數與估算皆由固定規則計算；在支援 Apple Intelligence 的 iPhone 上由本機 AI 改寫為白話每日摘要，無法使用 Apple Intelligence 時則改用內建本機範本。</p>
+                <h3>只留重要資訊，不打擾、不推銷</h3>
+                <p>打開就能看懂今天與週期重點。沒有雜亂文章、沒有社群干擾，也沒有一直催你訂閱的彈出視窗。</p>
+            </div>
+            <div class="feature">
+                <div class="feature-vignette" aria-hidden="true">
+                    <svg viewBox="0 0 260 84" fill="none" focusable="false">
+                        <rect x="28" y="13" width="46" height="58" rx="6" fill="var(--rose-soft)" fill-opacity="0.9"/>
+                        <rect x="78" y="13" width="52" height="58" rx="6" fill="var(--apricot-soft)" fill-opacity="0.95"/>
+                        <rect x="134" y="13" width="98" height="58" rx="6" fill="var(--lavender-soft)" fill-opacity="0.82"/>
+                        <line x1="28" y1="47" x2="232" y2="47" stroke="var(--muted)" stroke-width="1.2" stroke-dasharray="3.5 3.5" stroke-opacity="0.65"/>
+                        <path d="M38 56 L58 53 L78 57 L98 51 L118 54 L138 35 L158 31 L178 29 L198 33 L218 26" stroke="var(--lavender)" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+                        <circle cx="38" cy="56" r="3" fill="var(--lavender)"/>
+                        <circle cx="58" cy="53" r="3" fill="var(--lavender)"/>
+                        <circle cx="78" cy="57" r="3" fill="var(--lavender)"/>
+                        <circle cx="98" cy="51" r="3" fill="var(--lavender)"/>
+                        <circle cx="118" cy="54" r="3.2" fill="var(--surface)" stroke="var(--apricot-bar)" stroke-width="2.2"/>
+                        <circle cx="138" cy="35" r="3.4" fill="var(--lavender)"/>
+                        <circle cx="158" cy="31" r="3.4" fill="var(--lavender)"/>
+                        <circle cx="178" cy="29" r="3.4" fill="var(--lavender)"/>
+                        <circle cx="198" cy="33" r="3.2" fill="var(--lavender)"/>
+                        <circle cx="218" cy="26" r="3.4" fill="var(--lavender)"/>
+                    </svg>
                 </div>
-                <div class="feature">
-                    <h3>一鍵匯出個人週期紀錄 PDF</h3>
-                    <p>將自己記錄的週期歷史整理成乾淨的 PDF，方便自行保存或就診時帶去參考；親密紀錄預設關閉，且 App 不保留副本。</p>
+                <h3>一張圖，看懂你的週期</h3>
+                <p>整合 Apple Watch 手腕溫度或基礎體溫計、排卵試紙結果與經期於同一張互動圖表，左右拖曳就能掌握每日變化。</p>
+            </div>
+            <div class="feature">
+                <div class="feature-vignette" aria-hidden="true">
+                    <svg viewBox="0 0 260 84" fill="none" focusable="false">
+                        <line x1="112" y1="8" x2="112" y2="76" stroke="var(--rose)" stroke-opacity="0.3" stroke-dasharray="2.5 2.5"/>
+                        <line x1="148" y1="8" x2="148" y2="76" stroke="var(--rose)" stroke-opacity="0.3" stroke-dasharray="2.5 2.5"/>
+                        <rect x="44" y="13" width="172" height="15" rx="5" fill="var(--surface)" stroke="var(--border)"/>
+                        <rect x="44" y="13" width="26" height="15" rx="5" fill="var(--accent-soft)"/>
+                        <line x1="112" y1="15.5" x2="112" y2="25.5" stroke="var(--rose-bar)" stroke-width="2.5" stroke-opacity="0.28" stroke-linecap="round"/>
+                        <line x1="148" y1="15.5" x2="148" y2="25.5" stroke="var(--rose)" stroke-width="2.8" stroke-linecap="round"/>
+                        <rect x="44" y="34.5" width="172" height="15" rx="5" fill="var(--surface)" stroke="var(--border)"/>
+                        <rect x="44" y="34.5" width="26" height="15" rx="5" fill="var(--accent-soft)"/>
+                        <line x1="112" y1="37" x2="112" y2="47" stroke="var(--rose-bar)" stroke-width="2.8" stroke-opacity="0.62" stroke-linecap="round"/>
+                        <line x1="148" y1="37" x2="148" y2="47" stroke="var(--rose)" stroke-width="2.8" stroke-linecap="round"/>
+                        <rect x="44" y="56" width="172" height="15" rx="5" fill="var(--rose-soft)" stroke="var(--rose)" stroke-opacity="0.45"/>
+                        <rect x="44" y="56" width="26" height="15" rx="5" fill="var(--rose-bar)" fill-opacity="0.35"/>
+                        <line x1="112" y1="58.5" x2="112" y2="68.5" stroke="var(--rose)" stroke-width="3.2" stroke-linecap="round"/>
+                        <line x1="148" y1="58.5" x2="148" y2="68.5" stroke="var(--rose)" stroke-width="2.8" stroke-linecap="round"/>
+                        <text x="195" y="24" font-size="12" font-weight="600" fill="var(--muted)" text-anchor="middle">0.3</text>
+                        <text x="195" y="45.5" font-size="12" font-weight="600" fill="var(--muted)" text-anchor="middle">0.7</text>
+                        <text x="195" y="67" font-size="12" font-weight="700" fill="var(--rose)" text-anchor="middle">1.2</text>
+                    </svg>
                 </div>
-                <div class="feature">
-                    <h3>Apple「健康」為核心，加密備份好換機</h3>
-                    <p>你記錄的項目會寫回 Apple「健康」，讓紀錄始終屬於你；可開啟個人密碼加密的自動備份至自己的 iCloud 雲端硬碟或「檔案」，換機輕鬆且連開發者都解不開。</p>
+                <h3>私密對齊，比較排卵試紙</h3>
+                <p>透過輔助線拍攝或匯入試紙，直向排列比較 T／C 線。比值僅供視覺參考，照片私密保存在 App 內，不存系統相簿。</p>
+            </div>
+            <div class="feature">
+                <div class="feature-vignette" aria-hidden="true">
+                    <svg viewBox="0 0 260 84" fill="none" focusable="false">
+                        <rect x="38" y="18" width="52" height="48" rx="14" fill="var(--surface)" stroke="var(--border)"/>
+                        <path d="M64 53 C64 53 51 44.6 51 35.6 C51 31.6 54.1 29 57.7 29 C60.3 29 62.5 30.4 64 32.6 C65.5 30.4 67.7 29 70.3 29 C73.9 29 77 31.6 77 35.6 C77 44.6 64 53 64 53 Z" fill="var(--rose-bar)" fill-opacity="0.88"/>
+                        <path d="M100 37 H160" stroke="var(--apricot-bar)" stroke-width="2" stroke-linecap="round" stroke-dasharray="3.5 3.5"/>
+                        <path d="M155 32.5 L160.5 37 L155 41.5" stroke="var(--apricot-bar)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                        <path d="M160 48 H100" stroke="var(--lavender-bar)" stroke-width="2" stroke-linecap="round" stroke-dasharray="3.5 3.5"/>
+                        <path d="M105 43.5 L99.5 48 L105 52.5" stroke="var(--lavender-bar)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                        <rect x="170" y="18" width="52" height="48" rx="14" fill="var(--apricot-soft)" stroke="var(--border)"/>
+                        <rect x="186" y="40" width="20" height="15" rx="4" fill="var(--surface)" stroke="var(--apricot)" stroke-width="2"/>
+                        <path d="M190.5 40 V35.5 A5.5 5.5 0 0 1 201.5 35.5 V40" stroke="var(--apricot)" stroke-width="2" stroke-linecap="round"/>
+                        <circle cx="196" cy="47.5" r="2" fill="var(--apricot)"/>
+                    </svg>
                 </div>
-                <div class="feature">
-                    <h3>無帳號、無廣告、免訂閱</h3>
-                    <p>免註冊、無伺服器、無廣告、無追蹤。所有功能皆可直接使用，不需訂閱。</p>
+                <h3>Apple「健康」與加密備份</h3>
+                <p>支援的紀錄會寫回 Apple「健康」，資料始終屬於你。另可開啟個人密碼加密備份至自己的 iCloud 或「檔案」，換機更安心。</p>
+            </div>
+            <div class="feature">
+                <div class="feature-vignette" aria-hidden="true">
+                    <svg viewBox="0 0 260 84" fill="none" focusable="false">
+                        <circle cx="130" cy="42" r="35" fill="var(--lavender-soft)" fill-opacity="0.55"/>
+                        <g transform="translate(102, 14)">
+                            <rect width="56" height="56" rx="16" fill="var(--lavender-soft)" stroke="var(--border)"/>
+                            <path d="M28 11 L42 16.5 V27.5 C42 36.2 36 42.5 28 45.8 C20 42.5 14 36.2 14 27.5 V16.5 L28 11 Z" fill="var(--surface)" stroke="var(--lavender)" stroke-width="2"/>
+                            <rect x="23" y="27" width="10" height="8" rx="2.2" fill="var(--lavender)"/>
+                            <path d="M25.2 27 V24.2 A2.8 2.8 0 0 1 30.8 24.2 V27" stroke="var(--lavender)" stroke-width="2" stroke-linecap="round"/>
+                        </g>
+                    </svg>
                 </div>
-            </section>
+                <h3>無帳號、無廣告、免訂閱</h3>
+                <p>免註冊、無伺服器、無廣告、無追蹤。所有功能皆可直接使用，不需訂閱。</p>
+            </div>
+        </section>
 
         <section class="app-preview" aria-labelledby="app-preview">
             <h2 id="app-preview">看看 App 裡的畫面</h2>
