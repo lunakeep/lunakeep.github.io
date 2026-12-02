@@ -1,0 +1,55 @@
+{
+  "app_revision": "48d8064f38a80fd99c96e4cef84835593f167eeb",
+  "capture_revision": "b03e2995d14b545b7582de2805e072a381025fd2",
+  "run_id": "46775397566",
+  "fixture": "fake Health + sample cycle + sample strip ratios",
+  "files": {
+    "website-lh-en-light.png": {
+      "sha256": "d9e56ff1c4fa98ec2d281b55e60aa9700dad2825881f1ce60a82ce210cba8ff2",
+      "width": 1206,
+      "height": 2622
+    },
+    "website-lh-en-dark.png": {
+      "sha256": "eea00e8ad1b7b3ea2b76968c53fc89ded87ef2ae68408a6f7f18df65dc55052d",
+      "width": 1206,
+      "height": 2622
+    },
+    "website-lh-zh-Hant-light.png": {
+      "sha256": "9ba3d52321d7b72c2f5b570157521ea8b7411d54567bd57e287366edc75561b5",
+      "width": 1206,
+      "height": 2622
+    },
+    "website-lh-zh-Hant-dark.png": {
+      "sha256": "e413383cba3be627411979d8b43b2c0ad8fa49b3a60caeecf21e91fbd5f93e6c",
+      "width": 1206,
+      "height": 2622
+    }
+  },
+  "tag": "website-lh-46775397566",
+  "published_files": {
+    "lh-en-light-d9e56ff1c4fa.png": {
+      "sha256": "d9e56ff1c4fa98ec2d281b55e60aa9700dad2825881f1ce60a82ce210cba8ff2",
+      "width": 1206,
+      "height": 2622,
+      "source_file": "website-lh-en-light.png"
+    },
+    "lh-en-dark-eea00e8ad1b7.png": {
+      "sha256": "eea00e8ad1b7b3ea2b76968c53fc89ded87ef2ae68408a6f7f18df65dc55052d",
+      "width": 1206,
+      "height": 2622,
+      "source_file": "website-lh-en-dark.png"
+    },
+    "lh-zh-Hant-light-9ba3d52321d7.png": {
+      "sha256": "9ba3d52321d7b72c2f5b570157521ea8b7411d54567bd57e287366edc75561b5",
+      "width": 1206,
+      "height": 2622,
+      "source_file": "website-lh-zh-Hant-light.png"
+    },
+    "lh-zh-Hant-dark-e413383cba3b.png": {
+      "sha256": "e413383cba3be627411979d8b43b2c0ad8fa49b3a60caeecf21e91fbd5f93e6c",
+      "width": 1206,
+      "height": 2622,
+      "source_file": "website-lh-zh-Hant-dark.png"
+    }
+  }
+}

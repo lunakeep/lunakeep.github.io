@@ -37,3 +37,5 @@ See [ADR 0001](docs/adr/0001-website-marketing-and-macaron.md) for the marketing
 Language routing, fallback behavior, and SEO decisions are recorded in [ADR 0002](docs/adr/0002-separate-language-pages.md).
 
 The concise six-card lineup (native iOS craftsmanship, essentials-only calm UX, and Macaron SVG vignettes) is recorded in [ADR 0003](docs/adr/0003-concise-feature-cards-and-vignettes.md).
+
+Current LH gallery screenshot sources and cache-safe asset mapping are documented in [ADR 0004](docs/adr/0004-current-lh-gallery-captures.md).
