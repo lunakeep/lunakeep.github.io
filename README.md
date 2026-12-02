@@ -39,3 +39,5 @@ Language routing, fallback behavior, and SEO decisions are recorded in [ADR 0002
 The concise six-card lineup (native iOS craftsmanship, essentials-only calm UX, and Macaron SVG vignettes) is recorded in [ADR 0003](docs/adr/0003-concise-feature-cards-and-vignettes.md).
 
 Current LH gallery screenshot sources and cache-safe asset mapping are documented in [ADR 0004](docs/adr/0004-current-lh-gallery-captures.md).
+
+The Support page Apple Health permissions guide and its three inline HTML/SVG visual diagrams are recorded in [ADR 0005](docs/adr/0005-support-health-access-guide.md).
