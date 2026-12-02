@@ -1,6 +1,6 @@
 # 0006. Collapsible Support FAQ and a separate Apple Health guide
 
-- Status: Accepted
+- Status: Accepted (the link-only answer is amended by [ADR 0007](0007-health-faq-introduction.md))
 - Date: 2026-12-02 (Australia/Brisbane)
 - Decision maker: Whitney, in the Support layout conversation
 - Issue: https://github.com/lunakeep/lunakeep.github.io/issues/5
