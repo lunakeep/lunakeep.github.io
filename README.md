@@ -41,3 +41,5 @@ The concise six-card lineup (native iOS craftsmanship, essentials-only calm UX, 
 Current LH gallery screenshot sources and cache-safe asset mapping are documented in [ADR 0004](docs/adr/0004-current-lh-gallery-captures.md).
 
 The Support page Apple Health permissions guide and its three inline HTML/SVG visual diagrams are recorded in [ADR 0005](docs/adr/0005-support-health-access-guide.md).
+
+The Support FAQ disclosure layout and separate Apple Health guide routes (`/support/health-access/` and `/zh/support/health-access/`) are recorded in [ADR 0006](docs/adr/0006-support-faq-and-separate-health-guide.md).

@@ -1,6 +1,6 @@
 # 0005. Support Apple Health permissions guide and inline visual diagrams
 
-- Status: Accepted
+- Status: Accepted (guide placement amended by [ADR 0006](0006-support-faq-and-separate-health-guide.md))
 - Date: 2026-12-01 (Australia/Brisbane)
 - Decision maker: Whitney, in the website design review conversation
 - Related: [ADR 0001](0001-website-marketing-and-macaron.md) (Macaron Palette 1), [ADR 0002](0002-separate-language-pages.md) (separate English and Traditional Chinese pages), CycleCompanion ADR 0115 (official manual Health recovery paths), ADR 0118 (v1 scope without pregnancy mode), ADR 0140 (general cycle positioning), and ADR 0015 (Traditional Chinese style).

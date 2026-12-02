@@ -591,3 +591,42 @@ a { color: var(--accent); text-decoration-thickness: 1px; text-underline-offset:
     .ha-compare { grid-template-columns: 1fr; }
 }
 @media (prefers-contrast: more) { :root { --border: var(--muted); --icon-edge: var(--muted); } }
+
+/* Support FAQ disclosures keep the question visible and the answer together. */
+.doc .faq-title { margin: 36px 0 16px; padding: 0; border: 0; font-size: 24px; }
+.faq-list { border-top: 1px solid var(--border); }
+.faq-item { border-bottom: 1px solid var(--border); }
+.faq-item > summary {
+    position: relative;
+    min-height: 64px;
+    padding: 20px 40px 20px 0;
+    color: var(--text);
+    font-size: 17px;
+    font-weight: 600;
+    line-height: 1.5;
+    list-style: none;
+    cursor: pointer;
+    overflow-wrap: anywhere;
+}
+.faq-item > summary::-webkit-details-marker { display: none; }
+.faq-item > summary::after {
+    content: "";
+    position: absolute;
+    top: 25px;
+    right: 6px;
+    width: 8px;
+    height: 8px;
+    border-right: 1.5px solid var(--muted);
+    border-bottom: 1.5px solid var(--muted);
+    transform: rotate(45deg);
+}
+.faq-item[open] > summary::after { top: 29px; transform: rotate(225deg); }
+.faq-item > summary:hover { color: var(--accent); }
+.faq-item > summary:focus-visible { outline: 2px solid var(--accent); outline-offset: 4px; border-radius: 4px; }
+.faq-answer { padding: 0 0 24px; line-height: 1.75; overflow-wrap: anywhere; }
+.faq-answer > :first-child { margin-top: 0; }
+.faq-answer > :last-child { margin-bottom: 0; }
+.faq-answer .health-guide { margin-bottom: 0; }
+.faq-answer .health-guide > h2 { font-size: 23px; margin: 24px 0 12px; padding: 0; border: 0; }
+.faq-answer .health-guide .lead { font-size: 16px; }
+.faq-item, .health-guide { scroll-margin-top: 24px; }

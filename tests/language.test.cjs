@@ -67,3 +67,26 @@ test('A redirected page settles without another redirect', () => {
     const target = new URL(first.redirected);
     assert.equal(visit({route: target.pathname + target.search + target.hash, page: 'support', lang: 'zh-Hant'}).redirected, undefined);
 });
+
+test('Traditional Chinese detection routes the standalone Health guide', () => {
+    assert.equal(visit({route: '/support/health-access/?source=app', page: 'health-access', languages: ['zh-TW']}).redirected, 'https://lunakeep.github.io/zh/support/health-access/?source=app');
+});
+test('Manual English choice remains effective on the standalone Health guide', () => {
+    assert.equal(visit({route: '/support/health-access/?lang=en', page: 'health-access', languages: ['zh-TW'], stored: 'zh-Hant'}).redirected, undefined);
+});
+test('A direct Chinese Health guide remains Chinese', () => {
+    assert.equal(visit({route: '/zh/support/health-access/', page: 'health-access', lang: 'zh-Hant', stored: 'en'}).redirected, undefined);
+});
+
+const supportSource = fs.readFileSync(path.join(__dirname, '../assets/support.js'), 'utf8');
+for (const [lang, prefix] of [['en', ''], ['zh-Hant', '/zh']]) {
+    test(`Legacy Health access anchor redirects to the ${lang} guide`, () => {
+        let redirected;
+        vm.runInNewContext(supportSource, {
+            URL,
+            window: {location: {href: `https://lunakeep.github.io${prefix}/support/?source=app#health-access`, replace(url) { redirected = url; }}},
+            document: {documentElement: {lang, dataset: {page: 'support'}}}
+        });
+        assert.equal(redirected, `https://lunakeep.github.io${prefix}/support/health-access/?source=app#health-access`);
+    });
+}

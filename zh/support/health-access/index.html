@@ -1,0 +1,167 @@
+<!doctype html>
+<html lang="zh-Hant" data-page="health-access">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Luna Keep · Apple「健康」權限與資料排解</title>
+<meta name="description" content="管理 Luna Keep 的 Apple「健康」權限，排查缺少資料與無法儲存紀錄的問題。">
+<meta property="og:title" content="Luna Keep · Apple「健康」權限與資料排解">
+<meta property="og:description" content="管理 Luna Keep 的 Apple「健康」權限，排查缺少資料與無法儲存紀錄的問題。">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://lunakeep.github.io/zh/support/health-access/">
+<meta property="og:locale" content="zh_TW">
+<meta property="og:image" content="https://lunakeep.github.io/icon.png">
+<meta name="twitter:card" content="summary">
+<link rel="canonical" href="https://lunakeep.github.io/zh/support/health-access/">
+<link rel="alternate" hreflang="en" href="https://lunakeep.github.io/support/health-access/">
+<link rel="alternate" hreflang="zh-Hant" href="https://lunakeep.github.io/zh/support/health-access/">
+<link rel="alternate" hreflang="x-default" href="https://lunakeep.github.io/support/health-access/">
+<link rel="icon" href="/favicon.png?v=8b24f54a6ea0">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png?v=8b24f54a6ea0">
+<script src="/assets/language.js?v=e725e6dc0d92"></script>
+<link rel="stylesheet" href="/assets/style.css?v=056f95e4859f">
+</head>
+<body>
+<div class="wrap">
+    <header class="site-header">
+        <a class="brand" href="/zh/">Luna Keep</a>
+        <nav aria-label="主要導覽與語言"><a href="/zh/privacy/">隱私權政策</a><a href="/zh/support/">支援</a><a href="/support/health-access/?lang=en" lang="en" hreflang="en" data-language="en" aria-label="Switch to English">English</a></nav>
+    </header>
+    <main class="doc">
+<section id="health-access" class="health-guide" aria-labelledby="health-access-title">
+    <h1 id="health-access-title">管理 Apple「健康」權限與資料未顯示排解</h1>
+    <p class="lead">Luna Keep 免帳號、無伺服器，所有 Apple「健康」支援的週期紀錄都會直接寫回「健康」，並從中讀取 Apple Watch 夜間手腕溫度或基礎體溫。如果發現圖表沒有資料，或儲存紀錄時提示權限不足，以下帶你在一分鐘內完成排查。</p>
+
+    <h3>1. 重新開啟「尚未詢問過」的核心權限</h3>
+    <p>如果你先前在設定過程點了「稍後再說」，或略過了首頁的授權提示，隨時都可以從 App 內重新發起系統授權：</p>
+    <ol>
+        <li>打開 <b>Luna Keep</b>，前往 <b>設定 ＞ 健康存取權限</b>。</li>
+        <li>若尚有未詢問過的核心權限，畫面頂端會出現玫瑰色的 <b>「請求健康存取權限」</b> 按鈕，點一下即可開啟系統授權頁。</li>
+        <li>勾選想分享的項目並點選 <b>「允許」</b>。</li>
+    </ol>
+    <figure class="ha-figure">
+        <div class="ha-mockup" role="img" aria-label="Luna Keep 設定中的健康存取權限畫面示意圖，顯示尚有健康權限未授權提示卡與請求健康存取權限按鈕">
+            <div class="ha-mockup-bar">
+                <span class="ha-mockup-title">健康存取權限</span>
+                <span class="ha-info-pill"><svg width="13" height="13" viewBox="0 0 16 16" fill="none" aria-hidden="true" focusable="false"><circle cx="8" cy="8" r="6.5" stroke="currentColor" stroke-width="1.4"/><line x1="8" y1="7" x2="8" y2="11.2" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/><circle cx="8" cy="4.7" r="0.9" fill="currentColor"/></svg>運作方式</span>
+            </div>
+            <div class="ha-hero-subcard">
+                <div class="ha-hero-row">
+                    <span class="ha-heart-badge" aria-hidden="true">
+                        <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor" focusable="false"><path d="M12 20.2C12 20.2 3.8 14.9 3.8 8.9C3.8 6.1 6 4 8.7 4C10.4 4 11.4 4.9 12 6C12.6 4.9 13.6 4 15.3 4C18 4 20.2 6.1 20.2 8.9C20.2 14.9 12 20.2 12 20.2Z"/></svg>
+                    </span>
+                    <div class="ha-hero-copy">
+                        <strong>尚有健康權限未授權</strong>
+                        <span>點下方按鈕即可開啟 iOS 健康授權畫面。</span>
+                    </div>
+                </div>
+                <span class="ha-cta-pill">請求健康存取權限</span>
+            </div>
+        </div>
+        <figcaption class="ha-caption">畫面會依目前的授權狀態提示下一步，切回 Luna Keep 時會自動重新整理。</figcaption>
+    </figure>
+
+    <h3>2. 重新開啟「曾經關閉（已拒絕）」的權限</h3>
+    <p>依 Apple iOS 的隱私機制，只要某個健康項目曾經選過「不允許」，<b>任何 App 都無法再次跳出系統授權視窗</b>。請透過以下 3 個步驟手動開啟：</p>
+    <figure class="ha-figure">
+        <div class="ha-steps" role="img" aria-label="Apple「健康」3 步驟操作示意圖：點選摘要右上角頭像、依序前往隱私權與 App 中的 Luna Keep、開啟手腕溫度與經血流量及基礎體溫開關">
+            <div class="ha-step-card">
+                <div class="ha-step-head">
+                    <span class="ha-step-num">1</span>
+                    <span class="ha-step-title">打開「健康」點右上角頭像</span>
+                </div>
+                <div class="ha-mini-screen" aria-hidden="true">
+                    <div class="ha-mini-topbar">
+                        <span class="ha-mini-heading">摘要</span>
+                        <span class="ha-avatar-ring">
+                            <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor" focusable="false"><circle cx="12" cy="8.5" r="4"/><path d="M5.5 20C5.5 16.4 8.4 14 12 14C15.6 14 18.5 16.4 18.5 20"/></svg>
+                        </span>
+                    </div>
+                    <div class="ha-mini-placeholder"></div>
+                    <div class="ha-mini-placeholder short"></div>
+                </div>
+            </div>
+            <div class="ha-step-card">
+                <div class="ha-step-head">
+                    <span class="ha-step-num">2</span>
+                    <span class="ha-step-title">隱私權 ＞ App ＞ Luna Keep</span>
+                </div>
+                <div class="ha-mini-screen" aria-hidden="true">
+                    <div class="ha-mini-heading">隱私權</div>
+                    <div class="ha-mini-list">
+                        <div class="ha-mini-row"><span>App</span><span>›</span></div>
+                        <div class="ha-mini-row is-active"><span>Luna Keep</span><span>›</span></div>
+                        <div class="ha-mini-row"><span>裝置</span><span>›</span></div>
+                    </div>
+                </div>
+            </div>
+            <div class="ha-step-card">
+                <div class="ha-step-head">
+                    <span class="ha-step-num">3</span>
+                    <span class="ha-step-title">開啟所需項目並切回 App</span>
+                </div>
+                <div class="ha-mini-screen" aria-hidden="true">
+                    <div class="ha-mini-list">
+                        <div class="ha-mini-row is-toggle"><span>手腕溫度</span><span class="ha-switch"></span></div>
+                        <div class="ha-mini-row is-toggle"><span>經血流量</span><span class="ha-switch"></span></div>
+                        <div class="ha-mini-row is-toggle"><span>基礎體溫</span><span class="ha-switch"></span></div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="ha-alt-note"><strong>備用路徑：</strong>你也可以前往 iPhone <b>「設定」＞「隱私權與安全性」＞「健康」＞「Luna Keep」</b> 調整。</div>
+    </figure>
+    <ol>
+        <li>打開 iPhone 內建的 <b>「健康」App</b>，點一下右上角的 <b>個人照片</b>。</li>
+        <li>在 <b>「隱私權」</b> 下方，依序點選 <b>「App」＞「Luna Keep」</b>。</li>
+        <li>將想要讀取或寫入的項目開關打開。</li>
+        <li>切回 <b>Luna Keep</b>，<b>「健康存取權限」</b> 畫面會自動重新整理狀態。</li>
+    </ol>
+
+    <h3>3. 為什麼 App 裡看不到「讀取權限」有沒有打開？</h3>
+    <figure class="ha-figure">
+        <div class="ha-compare">
+            <div class="ha-compare-card">
+                <span class="ha-pill-tag ha-pill-lavender">App 可以準確知道</span>
+                <h4>寫入權限（Write）</h4>
+                <ul class="ha-status-list">
+                    <li>
+                        <span class="ha-pill-tag ha-pill-lavender">已授權</span>
+                        <span>可直接寫回 Apple「健康」</span>
+                    </li>
+                    <li>
+                        <span class="ha-pill-tag ha-pill-rose">已拒絕</span>
+                        <span>顯示 3 步驟手動開啟引導</span>
+                    </li>
+                    <li>
+                        <span class="ha-pill-tag ha-pill-apricot">尚未請求</span>
+                        <span>可在 App 內一鍵請求</span>
+                    </li>
+                </ul>
+            </div>
+            <div class="ha-compare-card is-read">
+                <span class="ha-pill-tag ha-pill-apricot">iOS 保護隱私・不向 App 公開</span>
+                <h4>讀取權限（Read）</h4>
+                <p class="ha-compare-note">App 只能看到系統是否曾彈出視窗（<strong>已詢問／不需請求</strong>），絕不會知道開關是否已打開。</p>
+                <div class="ha-read-callout">若發現缺少體溫或經期資料，請依上方 3 步驟到 Apple「健康」確認讀取開關是否已開啟。</div>
+            </div>
+        </div>
+    </figure>
+    <p>這是 Apple iOS 的隱私保護設計——<b>系統不會告訴任何 App 使用者是否允許讀取健康資料</b>：</p>
+    <ul>
+        <li><b>寫入權限</b>：App 可以準確顯示目前是「已授權」、「已拒絕」或「尚未請求」。</li>
+        <li><b>讀取權限</b>：App 只能知道系統是否曾詢問過（「已詢問／不需請求」），<b>這不代表開關已開啟</b>。</li>
+    </ul>
+    <p>因此，如果發現體溫曲線或原本存在「健康」裡的經期紀錄沒有顯示出來，請直接到 <b>「健康」App ＞ 個人照片 ＞ 隱私權 ＞ App ＞ Luna Keep</b>，確認「允許 Luna Keep 讀取」底下的項目（例如手腕溫度、基礎體溫、經血流量）都已開啟。</p>
+
+    <h3>4. 為什麼沒有一開始就請求所有選用權限？</h3>
+    <p>為了不讓你在初次使用時面對數十個用不到的開關，Luna Keep 只會在你實際使用該功能（例如記錄特定週期症狀）時，才會向 iOS 請求對應的選用權限。</p>
+</section>
+<p><a href="/zh/support/">返回常見問題</a></p>
+    </main>    <footer class="site-footer">
+        <span>© 2026 The Coding Wombats</span>
+        <span><a href="/zh/privacy/">隱私權政策</a> · <a href="/zh/support/">支援</a> · <a href="mailto:thecodingwombats@gmail.com">thecodingwombats@gmail.com</a></span>
+    </footer>
+</div>
+</body>
+</html>

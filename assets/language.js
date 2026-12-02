@@ -6,7 +6,8 @@
     const routes = {
         home: { en: '/', 'zh-Hant': '/zh/' },
         privacy: { en: '/privacy/', 'zh-Hant': '/zh/privacy/' },
-        support: { en: '/support/', 'zh-Hant': '/zh/support/' }
+        support: { en: '/support/', 'zh-Hant': '/zh/support/' },
+        'health-access': { en: '/support/health-access/', 'zh-Hant': '/zh/support/health-access/' }
     };
     const page = document.documentElement.dataset.page;
     if (!routes[page]) return;
