@@ -78,6 +78,16 @@ test('A direct Chinese Health guide remains Chinese', () => {
     assert.equal(visit({route: '/zh/support/health-access/', page: 'health-access', lang: 'zh-Hant', stored: 'en'}).redirected, undefined);
 });
 
+test('Traditional Chinese detection routes the Contact page', () => {
+    assert.equal(visit({route: '/contact/?source=app', page: 'contact', languages: ['zh-TW']}).redirected, 'https://lunakeep.github.io/zh/contact/?source=app');
+});
+test('Manual English choice remains effective on the Contact page', () => {
+    assert.equal(visit({route: '/contact/?lang=en', page: 'contact', languages: ['zh-TW'], stored: 'zh-Hant'}).redirected, undefined);
+});
+test('A direct Chinese Contact page remains Chinese', () => {
+    assert.equal(visit({route: '/zh/contact/', page: 'contact', lang: 'zh-Hant', stored: 'en'}).redirected, undefined);
+});
+
 const supportSource = fs.readFileSync(path.join(__dirname, '../assets/support.js'), 'utf8');
 for (const [lang, prefix] of [['en', ''], ['zh-Hant', '/zh']]) {
     test(`Legacy Health access anchor redirects to the ${lang} guide`, () => {
