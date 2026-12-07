@@ -265,12 +265,12 @@ a { color: var(--accent); text-decoration-thickness: 1px; text-underline-offset:
 .app-preview { padding: 20px 0 40px; }
 .app-preview h2 { font-family: var(--serif); font-size: 28px; font-weight: 500; margin: 0 0 8px; }
 .preview-note { color: var(--muted); font-size: 14px; margin: 0 0 24px; }
-.preview-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 24px; }
+.preview-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 20px; }
 .preview-grid figure { margin: 0; min-width: 0; text-align: center; }
 .preview-grid picture { display: block; max-width: 268px; margin: 0 auto; }
-.preview-grid img { display: block; width: 100%; height: auto; border-radius: 22px; border: 1px solid var(--border); box-shadow: 0 8px 24px rgb(40 20 55 / 12%); }
+.preview-grid img { display: block; width: 100%; height: auto; border-radius: 20px; border: 1px solid var(--border); box-shadow: 0 8px 24px rgb(40 20 55 / 12%); }
 .preview-grid figcaption { margin-top: 14px; color: var(--muted); font-size: 15px; }
-@media (max-width: 520px) { .preview-grid { grid-template-columns: 1fr; gap: 30px; } }
+@media (max-width: 640px) { .preview-grid { grid-template-columns: 1fr; gap: 30px; } }
 
 /* Support page: Apple Health permissions guide & 3 visual diagrams */
 .health-guide { margin-bottom: 36px; }
