@@ -11,7 +11,7 @@
         en: {
             sending: 'Sending…',
             idle: 'Send message',
-            success: 'Thanks for reaching out. Your message has been sent and we will reply to your email soon.',
+            success: 'Thanks for reaching out. Your message has been sent and we will reply as soon as possible.',
             invalid: 'Please fill in your name, a valid email address, and your message.',
             unconfigured: 'The contact form is not activated yet. Please email us directly at ',
             failed: 'We could not send your message right now. Please try again later or email us directly at '
@@ -19,7 +19,7 @@
         'zh-Hant': {
             sending: '傳送中…',
             idle: '送出訊息',
-            success: '已收到你的訊息，我們會盡快透過電子郵件回覆。',
+            success: '已收到你的訊息，我們會盡快回覆。',
             invalid: '請完整填寫姓名、有效的電子郵件與訊息內容。',
             unconfigured: '聯絡表單尚未完成啟用，請暫時直接來信至 ',
             failed: '目前無法送出訊息，請稍後再試，或直接來信至 '
