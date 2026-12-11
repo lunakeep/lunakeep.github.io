@@ -8,7 +8,8 @@
         privacy: { en: '/privacy/', 'zh-Hant': '/zh/privacy/' },
         support: { en: '/support/', 'zh-Hant': '/zh/support/' },
         'health-access': { en: '/support/health-access/', 'zh-Hant': '/zh/support/health-access/' },
-        contact: { en: '/contact/', 'zh-Hant': '/zh/contact/' }
+        contact: { en: '/contact/', 'zh-Hant': '/zh/contact/' },
+        releases: { en: '/releases/', 'zh-Hant': '/zh/releases/' }
     };
     const page = document.documentElement.dataset.page;
     if (!routes[page]) return;

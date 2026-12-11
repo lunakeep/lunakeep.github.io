@@ -87,6 +87,12 @@ test('Manual English choice remains effective on the Contact page', () => {
 test('A direct Chinese Contact page remains Chinese', () => {
     assert.equal(visit({route: '/zh/contact/', page: 'contact', lang: 'zh-Hant', stored: 'en'}).redirected, undefined);
 });
+test('Traditional Chinese detection routes the Release Notes page', () => {
+    assert.equal(visit({route: '/releases/?source=app#known-issues', page: 'releases', languages: ['zh-TW']}).redirected, 'https://lunakeep.github.io/zh/releases/?source=app#known-issues');
+});
+test('A direct Chinese Release Notes page remains Chinese', () => {
+    assert.equal(visit({route: '/zh/releases/', page: 'releases', lang: 'zh-Hant', stored: 'en'}).redirected, undefined);
+});
 
 const supportSource = fs.readFileSync(path.join(__dirname, '../assets/support.js'), 'utf8');
 for (const [lang, prefix] of [['en', ''], ['zh-Hant', '/zh']]) {

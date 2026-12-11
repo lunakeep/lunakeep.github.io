@@ -739,3 +739,45 @@ a { color: var(--accent); text-decoration-thickness: 1px; text-underline-offset:
     .contact-card { padding: 18px; }
     .contact-submit { width: 100%; }
 }
+
+/* Release notes */
+.release-lead { color: var(--muted); font-size: 16px; margin: 10px 0 8px; }
+.doc .release-section > h2 { margin-top: 40px; }
+.release-issue,
+.release-version {
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: 18px;
+    padding: 18px 22px;
+    margin: 16px 0;
+    box-shadow: var(--card-shadow);
+    scroll-margin-top: 24px;
+}
+.release-issue h3,
+.release-version h3 { margin: 0 0 6px; font-size: 17px; }
+.release-version h3 { font-family: var(--serif); font-weight: 500; font-size: 24px; }
+.release-issue p { margin: 8px 0 0; font-size: 15px; }
+.release-version h4 { margin: 18px 0 6px; font-size: 14px; color: var(--accent); letter-spacing: 0.02em; }
+.release-version ul { margin: 0; padding-left: 20px; }
+.release-version li { font-size: 15px; }
+.release-meta { color: var(--muted); font-size: 13px; margin: 0; }
+.release-issue .release-meta { margin-top: 10px; }
+.release-badge {
+    display: inline-block;
+    vertical-align: middle;
+    margin-left: 8px;
+    padding: 3px 10px;
+    border-radius: 999px;
+    background: var(--lavender-soft);
+    color: var(--lavender);
+    font: 600 12px/1.4 var(--sans);
+}
+.visually-hidden {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    margin: -1px;
+    overflow: hidden;
+    clip: rect(0 0 0 0);
+    white-space: nowrap;
+}
