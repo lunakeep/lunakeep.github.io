@@ -1,0 +1,128 @@
+/* Beta sign-up page. Self-contained: loaded only by /beta/ and /zh/beta/, on top of style.css tokens. */
+.beta-lead { color: var(--muted); font-size: 16px; margin: 10px 0 24px; }
+.beta-notice {
+    background: var(--accent-soft);
+    border: 1px solid var(--border);
+    border-radius: 14px;
+    padding: 14px 18px;
+    margin: 0 0 24px;
+    color: var(--muted);
+    font-size: 14px;
+    line-height: 1.65;
+}
+.beta-notice p { margin: 0; }
+.beta-card {
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: 20px;
+    padding: 24px;
+    box-shadow: var(--card-shadow);
+    margin: 0 0 28px;
+}
+.beta-form { display: flex; flex-direction: column; gap: 20px; }
+.doc .beta-section {
+    font-family: var(--sans);
+    font-size: 13px;
+    font-weight: 700;
+    letter-spacing: 0.06em;
+    text-transform: uppercase;
+    color: var(--accent);
+    margin: 12px 0 -6px;
+    padding: 18px 0 0;
+    border-top: 1px solid var(--border);
+}
+.doc .beta-section:first-of-type { border-top: 0; padding-top: 0; margin-top: 0; }
+.beta-field { display: flex; flex-direction: column; gap: 6px; }
+.beta-field label,
+.beta-group legend { font-size: 14px; font-weight: 600; color: var(--text); }
+.beta-field input,
+.beta-field textarea {
+    width: 100%;
+    padding: 11px 14px;
+    border-radius: 12px;
+    border: 1px solid var(--border);
+    background: var(--bg);
+    color: var(--text);
+    font: 16px/1.5 var(--sans);
+    transition: border-color 0.15s, box-shadow 0.15s;
+}
+.beta-field textarea { resize: vertical; min-height: 110px; }
+.beta-field input:focus,
+.beta-field textarea:focus {
+    outline: none;
+    border-color: var(--accent);
+    box-shadow: 0 0 0 3px var(--rose-soft);
+}
+.beta-hint { margin: 0; font-size: 13px; color: var(--muted); line-height: 1.55; }
+.beta-optional { font-weight: 400; color: var(--muted); font-size: 13px; }
+.beta-group { border: 0; margin: 0; padding: 0; display: flex; flex-direction: column; gap: 8px; min-width: 0; }
+.beta-group legend { padding: 0; margin-bottom: 8px; }
+.beta-group legend .beta-hint { display: block; font-weight: 400; margin-top: 2px; }
+.beta-choice {
+    display: flex;
+    align-items: flex-start;
+    gap: 10px;
+    font-size: 15px;
+    line-height: 1.45;
+    color: var(--text);
+    cursor: pointer;
+}
+.beta-choice input {
+    flex: none;
+    width: 18px;
+    height: 18px;
+    margin: 1px 0 0;
+    accent-color: var(--cta);
+}
+.beta-other { margin-top: 4px; }
+.beta-other label { font-weight: 400; color: var(--muted); }
+.beta-consent { background: var(--accent-soft); border-radius: 14px; padding: 14px 16px; gap: 12px; }
+.beta-honeypot {
+    position: absolute;
+    left: -9999px;
+    width: 1px;
+    height: 1px;
+    opacity: 0;
+    pointer-events: none;
+}
+.beta-visually-hidden {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    margin: -1px;
+    overflow: hidden;
+    clip: rect(0 0 0 0);
+    white-space: nowrap;
+}
+.beta-submit {
+    appearance: none;
+    align-self: flex-start;
+    border: 0;
+    border-radius: 999px;
+    padding: 12px 26px;
+    background: var(--cta);
+    color: var(--cta-text);
+    font: 600 16px/1.3 var(--sans);
+    cursor: pointer;
+    transition: opacity 0.15s, transform 0.15s;
+}
+.beta-submit:hover:not(:disabled) { opacity: 0.92; transform: translateY(-1px); }
+.beta-submit:focus-visible { outline: 2px solid var(--accent); outline-offset: 3px; }
+.beta-submit:disabled { opacity: 0.6; cursor: wait; }
+.beta-status {
+    margin: 0;
+    padding: 12px 16px;
+    border-radius: 12px;
+    font-size: 14px;
+    line-height: 1.6;
+    border: 1px solid var(--border);
+}
+.beta-status.is-success { background: var(--lavender-soft); color: var(--lavender); }
+.beta-status.is-error { background: var(--rose-soft); color: var(--rose); }
+.beta-status a { color: inherit; font-weight: 600; }
+.beta-privacy h2 { font-size: 20px; margin-top: 8px; padding-top: 24px; }
+.beta-privacy p { color: var(--muted); font-size: 14px; }
+@media (max-width: 520px) {
+    .beta-card { padding: 18px; }
+    .beta-submit { width: 100%; }
+}
