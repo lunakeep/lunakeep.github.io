@@ -1,0 +1,105 @@
+<!doctype html>
+<html lang="en" data-page="releases">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Release Notes & Known Issues — Luna Keep</title>
+<meta name="description" content="What's new, improved and fixed in each App Store version of Luna Keep, and the issues we know about.">
+<meta property="og:title" content="Release Notes & Known Issues — Luna Keep">
+<meta property="og:description" content="What's new, improved and fixed in each App Store version of Luna Keep, and the issues we know about.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://lunakeep.github.io/releases/">
+<meta property="og:locale" content="en_US">
+<meta property="og:image" content="https://lunakeep.github.io/icon.png">
+<meta name="twitter:card" content="summary">
+<link rel="canonical" href="https://lunakeep.github.io/releases/">
+<link rel="alternate" hreflang="en" href="https://lunakeep.github.io/releases/">
+<link rel="alternate" hreflang="zh-Hant" href="https://lunakeep.github.io/zh/releases/">
+<link rel="alternate" hreflang="x-default" href="https://lunakeep.github.io/releases/">
+<link rel="icon" href="/favicon.ico?v=13a480dddd2e" sizes="any">
+<link rel="icon" type="image/png" sizes="64x64" href="/favicon.png?v=d68f01504b90">
+<link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png?v=7cc769013495">
+<script src="/assets/language.js?v=da55811570a0"></script>
+<link rel="stylesheet" href="/assets/style.css?v=4962ad415bc6">
+</head>
+<body>
+<div class="wrap">
+    <header class="site-header">
+        <a class="brand" href="/">Luna Keep</a>
+        <nav aria-label="Main navigation and language"><a href="/privacy/">Privacy</a><a href="/support/">Support</a><a href="/contact/">Contact</a><a href="/zh/releases/?lang=zh-Hant" lang="zh-Hant" hreflang="zh-Hant" data-language="zh-Hant" aria-label="切換為繁體中文">繁體中文</a></nav>
+    </header>
+    <main class="doc">
+<h1>Release Notes</h1>
+<p class="release-lead">What's new, improved and fixed in each App Store version of Luna Keep, and the issues we know about. Update to the latest version from the App Store to get every fix.</p>
+
+<section class="release-section" aria-labelledby="known-issues">
+    <h2 id="known-issues">Known issues</h2>
+    <p>Issues in the current version that we are working on. If something else isn’t working, please <a href="/contact/">contact us</a>.</p>
+    <article class="release-issue" id="health-read">
+        <h3>Today looks empty even though you have records</h3>
+        <p>If Luna Keep can’t read your data from Apple Health, for example because read access is turned off, Today may show “Log your last period to begin” and your reminders may be cleared.</p>
+        <p><b>Workaround:</b> In Luna Keep, open <b>Settings › Health access</b>. If you turned read access off before, turn it back on in the Health app. Our <a href="/support/health-access/">Health access guide</a> walks you through it.</p>
+        <p class="release-meta">Affects: 1.1.0</p>
+    </article>
+    <article class="release-issue" id="day-change">
+        <h3>Screens still show yesterday after midnight or a time-zone change</h3>
+        <p>If Luna Keep stays open past midnight, or you travel to another time zone, some screens may keep showing the previous day.</p>
+        <p><b>Workaround:</b> Close Luna Keep in the App Switcher and open it again.</p>
+        <p class="release-meta">Affects: 1.1.0</p>
+    </article>
+    <article class="release-issue" id="background-health">
+        <h3>Periods logged in Health or on Apple Watch don’t update reminders right away</h3>
+        <p>Reminders are only refreshed when Luna Keep is opened, so a period logged in another app may leave an out-of-date reminder.</p>
+        <p><b>Workaround:</b> Open Luna Keep once after logging in the Health app or on Apple Watch.</p>
+        <p class="release-meta">Affects: 1.1.0</p>
+    </article>
+    <article class="release-issue" id="other-sources">
+        <h3>Edits to entries saved by other apps don’t take effect</h3>
+        <p>Editing or deleting an entry that another app or device saved to Apple Health may look successful in Luna Keep, but the original entry stays.</p>
+        <p><b>Workaround:</b> Edit or delete those entries in the Health app.</p>
+        <p class="release-meta">Affects: 1.1.0</p>
+    </article>
+    <article class="release-issue" id="backup-folder">
+        <h3>Automatic backups stop when the backup folder can’t be reached</h3>
+        <p>If the folder you picked becomes unavailable, for example when iCloud Drive is offline, automatic backups pause until you choose the folder again.</p>
+        <p><b>Workaround:</b> Open <b>Settings › Backup</b> and choose the folder again. It’s worth checking the last backup date now and then.</p>
+        <p class="release-meta">Affects: 1.1.0</p>
+    </article>
+    <article class="release-issue" id="placeholder-stats">
+        <h3>Cycle statistics show placeholder numbers before your first complete cycle</h3>
+        <p>Before you have completed a cycle, values such as “28.0 days” and a spread of “0.0 days” may appear.</p>
+        <p><b>Workaround:</b> These are replaced by your own numbers once you complete a cycle.</p>
+        <p class="release-meta">Affects: 1.1.0</p>
+    </article>
+    <article class="release-issue" id="large-text-calendar">
+        <h3>The calendar is hard to read at the largest text sizes</h3>
+        <p>With the largest Accessibility text sizes, weekday names and dates may break across lines.</p>
+        <p><b>Workaround:</b> Choose a slightly smaller size in <b>Settings › Accessibility › Display &amp; Text Size › Larger Text</b>.</p>
+        <p class="release-meta">Affects: 1.1.0</p>
+    </article>
+    <article class="release-issue" id="log-dismiss">
+        <h3>Swiping down the Log sheet discards unsaved changes</h3>
+        <p>Closing the Log sheet by swiping down doesn’t ask before discarding what you entered.</p>
+        <p><b>Workaround:</b> Tap <b>Save</b> before closing the sheet.</p>
+        <p class="release-meta">Affects: 1.1.0</p>
+    </article>
+</section>
+
+<section class="release-section" aria-labelledby="versions">
+    <h2 id="versions" class="visually-hidden">Release Notes</h2>
+    <article class="release-version" id="v1.1.0">
+        <h3>Version 1.1.0 <span class="release-badge">Latest</span></h3>
+        <p class="release-meta"><time datetime="YYYY-MM-DD">YYYY-MM-DD</time></p>
+        <p>Luna Keep is now available on the App Store.</p>
+    </article>
+</section>
+
+<p><a href="/support/">← Back to Support</a></p>
+    </main>
+    <footer class="site-footer">
+        <span>© 2026 The Coding Wombats</span>
+        <span><a href="/privacy/">Privacy</a> · <a href="/support/">Support</a> · <a href="/releases/">Release Notes</a> · <a href="/contact/">Contact</a></span>
+    </footer>
+</div>
+</body>
+</html>
