@@ -1,0 +1,199 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Join the Beta — Luna Keep</title>
+<meta name="description" content="Apply to try Luna Keep before launch. Beta testers get a TestFlight invitation and help shape a private cycle tracker for iPhone.">
+<meta property="og:title" content="Join the Beta — Luna Keep">
+<meta property="og:description" content="Apply to try Luna Keep before launch. Beta testers get a TestFlight invitation and help shape a private cycle tracker for iPhone.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://lunakeep.github.io/beta/">
+<meta property="og:locale" content="en_US">
+<meta property="og:image" content="https://lunakeep.github.io/icon.png">
+<meta name="twitter:card" content="summary">
+<link rel="canonical" href="https://lunakeep.github.io/beta/">
+<link rel="alternate" hreflang="en" href="https://lunakeep.github.io/beta/">
+<link rel="alternate" hreflang="zh-Hant" href="https://lunakeep.github.io/zh/beta/">
+<link rel="alternate" hreflang="x-default" href="https://lunakeep.github.io/beta/">
+<link rel="icon" href="/favicon.ico?v=13a480dddd2e" sizes="any">
+<link rel="icon" type="image/png" sizes="64x64" href="/favicon.png?v=d68f01504b90">
+<link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png?v=7cc769013495">
+<link rel="stylesheet" href="/assets/style.css?v=ebcf501047b0">
+<link rel="stylesheet" href="/assets/beta.css?v=9281481b7af6">
+<script src="/assets/beta.js?v=39a2350268e0" defer></script>
+</head>
+<body>
+<div class="wrap">
+    <header class="site-header">
+        <a class="brand" href="/">Luna Keep</a>
+        <nav aria-label="Language"><a href="/zh/beta/" lang="zh-Hant" hreflang="zh-Hant" aria-label="切換為繁體中文">繁體中文</a></nav>
+    </header>
+    <main class="doc">
+<h1>Join the Luna Keep beta</h1>
+<p class="beta-lead">Try Luna Keep on your iPhone before launch. Tell us a little about how you track your cycle today, and we will send you a TestFlight invitation when a spot opens. Your answers help us decide what to build and improve next.</p>
+
+<div class="beta-notice">
+    <p>Requires iPhone with iOS 26 or later. Only your email is required; every other question is optional. Please do not include personal health data (such as cycle dates, temperatures or test results).</p>
+</div>
+
+<div class="beta-card">
+    <form class="beta-form" id="beta-form" novalidate>
+        <input type="checkbox" name="botcheck" class="beta-honeypot" tabindex="-1" autocomplete="off" aria-hidden="true">
+
+        <h2 class="beta-section">About you</h2>
+
+        <div class="beta-field">
+            <label for="beta-email">Email <span class="beta-optional">(required)</span></label>
+            <input id="beta-email" name="email" type="email" required maxlength="254" autocomplete="email" placeholder="you@example.com" data-label="Email">
+            <p class="beta-hint">We send the TestFlight invitation to this address.</p>
+        </div>
+
+        <div class="beta-field">
+            <label for="beta-apple-id">Apple Account email</label>
+            <input id="beta-apple-id" name="apple_id" type="email" maxlength="254" autocomplete="off" placeholder="Only if different from the email above" data-label="Apple Account email">
+            <p class="beta-hint">If your Apple Account (Apple ID) uses a different email, add it here so we can match your invitation.</p>
+        </div>
+
+        <div class="beta-field">
+            <label for="beta-name">Name or nickname</label>
+            <input id="beta-name" name="name" type="text" maxlength="120" autocomplete="nickname" placeholder="How should we greet you?" data-label="Name">
+        </div>
+
+        <fieldset class="beta-group">
+            <legend>Which iPhone do you use?</legend>
+            <label class="beta-choice"><input type="radio" name="iphone" value="iPhone 15 Pro or newer" data-label="iPhone"> iPhone 15 Pro or newer (supports Apple Intelligence)</label>
+            <label class="beta-choice"><input type="radio" name="iphone" value="Older iPhone on iOS 26" data-label="iPhone"> An older iPhone running iOS 26</label>
+            <label class="beta-choice"><input type="radio" name="iphone" value="Not sure" data-label="iPhone"> Not sure</label>
+        </fieldset>
+
+        <fieldset class="beta-group">
+            <legend>Do you wear an Apple Watch?</legend>
+            <label class="beta-choice"><input type="radio" name="watch" value="Series 8 / Ultra or newer" data-label="Apple Watch"> Yes, Series 8, Ultra or newer (wrist temperature)</label>
+            <label class="beta-choice"><input type="radio" name="watch" value="Older model" data-label="Apple Watch"> Yes, an older model</label>
+            <label class="beta-choice"><input type="radio" name="watch" value="No" data-label="Apple Watch"> No</label>
+        </fieldset>
+
+        <fieldset class="beta-group">
+            <legend>Which language would you use Luna Keep in?</legend>
+            <label class="beta-choice"><input type="radio" name="app_language" value="Traditional Chinese" data-label="App language"> 繁體中文</label>
+            <label class="beta-choice"><input type="radio" name="app_language" value="English" data-label="App language"> English</label>
+        </fieldset>
+
+        <h2 class="beta-section">How you track today</h2>
+        <fieldset class="beta-group">
+            <legend>Why do you track your cycle?<span class="beta-hint">Choose all that apply</span></legend>
+            <label class="beta-choice"><input type="checkbox" name="goal" value="Understand my body and cycle" data-label="Tracking goal"> To understand my body and cycle</label>
+            <label class="beta-choice"><input type="checkbox" name="goal" value="Trying to conceive" data-label="Tracking goal"> Trying to conceive</label>
+            <label class="beta-choice"><input type="checkbox" name="goal" value="Avoiding pregnancy" data-label="Tracking goal"> Avoiding pregnancy</label>
+            <label class="beta-choice"><input type="checkbox" name="goal" value="Managing a health condition" data-label="Tracking goal"> Managing a health condition (such as PCOS or endometriosis)</label>
+            <label class="beta-choice"><input type="checkbox" name="goal" value="Perimenopause or menopause" data-label="Tracking goal"> Perimenopause or menopause changes</label>
+            <label class="beta-choice"><input type="checkbox" name="goal" value="Prefer not to say" data-label="Tracking goal"> Prefer not to say</label>
+        </fieldset>
+
+        <fieldset class="beta-group">
+            <legend>How do you track your cycle now?<span class="beta-hint">Choose all that apply</span></legend>
+            <label class="beta-choice"><input type="checkbox" name="method" value="Apple Health Cycle Tracking" data-label="Current method"> Cycle Tracking in Apple Health</label>
+            <label class="beta-choice"><input type="checkbox" name="method" value="Another app" data-label="Current method"> Another period or ovulation app</label>
+            <label class="beta-choice"><input type="checkbox" name="method" value="Paper, calendar or spreadsheet" data-label="Current method"> Paper, a calendar or a spreadsheet</label>
+            <label class="beta-choice"><input type="checkbox" name="method" value="Not really tracking" data-label="Current method"> I do not really track yet</label>
+        </fieldset>
+
+        <fieldset class="beta-group">
+            <legend>Which apps have you used?<span class="beta-hint">Choose all that apply</span></legend>
+            <label class="beta-choice"><input type="checkbox" name="apps" value="Meiyou" data-label="Apps used"> Meiyou (美柚)</label>
+            <label class="beta-choice"><input type="checkbox" name="apps" value="Dayima" data-label="Apps used"> Dayima (大姨媽)</label>
+            <label class="beta-choice"><input type="checkbox" name="apps" value="Flo" data-label="Apps used"> Flo</label>
+            <label class="beta-choice"><input type="checkbox" name="apps" value="Clue" data-label="Apps used"> Clue</label>
+            <label class="beta-choice"><input type="checkbox" name="apps" value="Premom" data-label="Apps used"> Premom</label>
+            <div class="beta-field beta-other">
+                <label for="beta-apps_other">Other apps</label>
+                <input id="beta-apps_other" name="apps_other" type="text" maxlength="300" placeholder="App names" data-label="Other apps">
+            </div>
+        </fieldset>
+
+        <fieldset class="beta-group">
+            <legend>What do you log, or want to log?<span class="beta-hint">Choose all that apply</span></legend>
+            <label class="beta-choice"><input type="checkbox" name="logs" value="Period dates and flow" data-label="Logs"> Period dates and flow</label>
+            <label class="beta-choice"><input type="checkbox" name="logs" value="Symptoms and mood" data-label="Logs"> Symptoms and mood</label>
+            <label class="beta-choice"><input type="checkbox" name="logs" value="Basal body temperature" data-label="Logs"> Basal body temperature</label>
+            <label class="beta-choice"><input type="checkbox" name="logs" value="Ovulation (LH) tests" data-label="Logs"> Ovulation (LH) tests</label>
+            <label class="beta-choice"><input type="checkbox" name="logs" value="Cervical mucus" data-label="Logs"> Cervical mucus</label>
+            <label class="beta-choice"><input type="checkbox" name="logs" value="Apple Watch wrist temperature" data-label="Logs"> Apple Watch wrist temperature</label>
+            <label class="beta-choice"><input type="checkbox" name="logs" value="Sleep or heart rate" data-label="Logs"> Sleep or heart rate</label>
+        </fieldset>
+
+        <fieldset class="beta-group">
+            <legend>What frustrates you most about how you track now?<span class="beta-hint">Choose all that apply</span></legend>
+            <label class="beta-choice"><input type="checkbox" name="pain" value="Ads, upsells or subscriptions" data-label="Pain points"> Ads, upsells or subscriptions</label>
+            <label class="beta-choice"><input type="checkbox" name="pain" value="Privacy: data on company servers" data-label="Pain points"> Worried about my data on company servers</label>
+            <label class="beta-choice"><input type="checkbox" name="pain" value="Cluttered or complicated" data-label="Pain points"> Too cluttered or complicated</label>
+            <label class="beta-choice"><input type="checkbox" name="pain" value="Predictions feel inaccurate" data-label="Pain points"> Predictions feel inaccurate</label>
+            <label class="beta-choice"><input type="checkbox" name="pain" value="Hard to read or compare LH strips" data-label="Pain points"> Hard to read or compare LH strips</label>
+            <label class="beta-choice"><input type="checkbox" name="pain" value="Forget to log" data-label="Pain points"> I forget to log</label>
+            <label class="beta-choice"><input type="checkbox" name="pain" value="Poor Apple Health integration" data-label="Pain points"> Does not work well with Apple Health</label>
+            <label class="beta-choice"><input type="checkbox" name="pain" value="Hard to summarise for a doctor" data-label="Pain points"> Hard to summarise for a doctor</label>
+            <div class="beta-field beta-other">
+                <label for="beta-pain_other">Anything else?</label>
+                <input id="beta-pain_other" name="pain_other" type="text" maxlength="300" placeholder="Tell us in a few words" data-label="Other pain points">
+            </div>
+        </fieldset>
+
+        <h2 class="beta-section">What you'd like to try</h2>
+        <fieldset class="beta-group">
+            <legend>Which Luna Keep features are you most excited about?<span class="beta-hint">Choose all that apply</span></legend>
+            <label class="beta-choice"><input type="checkbox" name="features" value="Cycle chart and trends" data-label="Interested features"> Cycle chart and trends across cycles</label>
+            <label class="beta-choice"><input type="checkbox" name="features" value="LH strip photo comparison" data-label="Interested features"> LH strip photo comparison</label>
+            <label class="beta-choice"><input type="checkbox" name="features" value="Apple Health sync" data-label="Interested features"> Apple Health sync</label>
+            <label class="beta-choice"><input type="checkbox" name="features" value="Daily summaries and cycle reviews" data-label="Interested features"> Daily summaries and cycle reviews (on-device)</label>
+            <label class="beta-choice"><input type="checkbox" name="features" value="PDF summary for a doctor" data-label="Interested features"> PDF summary to share with a doctor</label>
+            <label class="beta-choice"><input type="checkbox" name="features" value="Encrypted backups" data-label="Interested features"> Encrypted backups</label>
+            <label class="beta-choice"><input type="checkbox" name="features" value="App Lock" data-label="Interested features"> App Lock with Face ID</label>
+        </fieldset>
+
+        <fieldset class="beta-group">
+            <legend>How often would you open Luna Keep?</legend>
+            <label class="beta-choice"><input type="radio" name="frequency" value="Daily" data-label="Expected use"> Every day</label>
+            <label class="beta-choice"><input type="radio" name="frequency" value="A few times a week" data-label="Expected use"> A few times a week</label>
+            <label class="beta-choice"><input type="radio" name="frequency" value="Around period or fertile window" data-label="Expected use"> Mainly around my period or fertile window</label>
+            <label class="beta-choice"><input type="radio" name="frequency" value="Not sure" data-label="Expected use"> Not sure yet</label>
+        </fieldset>
+
+        <div class="beta-field">
+            <label for="beta-notes">Anything else you would like us to know?</label>
+            <textarea id="beta-notes" name="notes" rows="4" maxlength="2000" placeholder="Ideas, wishes, what would make you switch…" data-label="Notes"></textarea>
+        </div>
+
+        <h2 class="beta-section">Your consent</h2>
+
+        <fieldset class="beta-group beta-consent">
+            <legend class="beta-visually-hidden">Consent</legend>
+            <label class="beta-choice"><input type="checkbox" name="ios_confirmed" value="Yes" required data-label="Has iOS 26+" data-consent> My iPhone runs iOS 26 or later. <span class="beta-optional">(required)</span></label>
+            <label class="beta-choice"><input type="checkbox" name="beta_consent" value="Yes" required data-label="Beta invite consent" data-consent> Email me the TestFlight invitation and messages about the beta, including occasional feedback questions. <span class="beta-optional">(required)</span></label>
+            <label class="beta-choice"><input type="checkbox" name="news_consent" value="Yes" data-label="Product news consent" data-consent> Yes, I&#x27;d also like to receive Luna Keep product news, such as the App Store launch and new features. I can unsubscribe at any time.</label>
+        </fieldset>
+
+        <p class="beta-status" id="beta-status" role="status" aria-live="polite" hidden></p>
+
+        <button type="submit" class="beta-submit">Apply to join the beta</button>
+    </form>
+    <noscript>
+        <p class="beta-status is-error" style="margin-top: 16px;">JavaScript is required to submit this form. You can email us directly at <a href="mailto:thecodingwombats@gmail.com">thecodingwombats@gmail.com</a>.</p>
+    </noscript>
+</div>
+
+<section class="beta-privacy" aria-labelledby="beta-privacy">
+    <h2 id="beta-privacy">How we use your answers</h2>
+    <p>Your answers are delivered to our inbox by a form-delivery service. We use them only to send TestFlight invitations and beta updates, and to improve Luna Keep. If you tick the product news box, we will also email you news such as the App Store launch; every email lets you unsubscribe.</p>
+    <p>We never sell or share your answers, and they are never combined with anything you log in the app. When you join through TestFlight, Apple shares with us the information described in its TestFlight terms, such as your invitation email, install and session counts, crash reports and any feedback you choose to send.</p>
+    <p>To have your answers deleted, email <a href="mailto:thecodingwombats@gmail.com">thecodingwombats@gmail.com</a>.</p>
+</section>
+
+<p><a href="/">← Back to Luna Keep</a></p>
+    </main>
+    <footer class="site-footer">
+        <span>© 2026 The Coding Wombats</span>
+    </footer>
+</div>
+</body>
+</html>

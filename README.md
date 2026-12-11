@@ -5,6 +5,8 @@ Independent product website: https://lunakeep.github.io/
 - Home: `/`
 - Privacy policy: `/privacy/`
 - Support: `/support/`
+- Contact: `/contact/`
+- Beta sign-up: `/beta/`
 
 English pages are at `/`, `/privacy/`, and `/support/`; Traditional Chinese pages are at `/zh/`, `/zh/privacy/`, and `/zh/support/`. Each page contains one language. Browser language detection runs on English entry routes; manual language selection is remembered locally. Direct `/zh/` links stay Chinese. Legacy `#zh` links redirect to the equivalent Chinese page. Styles, icons, and images are stored in this repository; no assets are loaded from the studio website.
 
@@ -43,3 +45,5 @@ Current LH gallery screenshot sources and cache-safe asset mapping are documente
 The Support page Apple Health permissions guide and its three inline HTML/SVG visual diagrams are recorded in [ADR 0005](docs/adr/0005-support-health-access-guide.md).
 
 The Support FAQ disclosure layout and separate Apple Health guide routes (`/support/health-access/` and `/zh/support/health-access/`) are recorded in [ADR 0006](docs/adr/0006-support-faq-and-separate-health-guide.md).
+
+The self-contained beta sign-up page (`/beta/`, `/zh/beta/`), its survey questions and consent wording are recorded in [ADR 0008](docs/adr/0008-beta-signup-landing.md).

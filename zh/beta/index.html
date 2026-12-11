@@ -1,0 +1,199 @@
+<!doctype html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>申請加入測試版 — Luna Keep</title>
+<meta name="description" content="搶先在上架前試用 Luna Keep。申請通過後會收到 TestFlight 邀請，一起打造 iPhone 上的私密週期紀錄 App。">
+<meta property="og:title" content="申請加入測試版 — Luna Keep">
+<meta property="og:description" content="搶先在上架前試用 Luna Keep。申請通過後會收到 TestFlight 邀請，一起打造 iPhone 上的私密週期紀錄 App。">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://lunakeep.github.io/zh/beta/">
+<meta property="og:locale" content="zh_TW">
+<meta property="og:image" content="https://lunakeep.github.io/icon.png">
+<meta name="twitter:card" content="summary">
+<link rel="canonical" href="https://lunakeep.github.io/zh/beta/">
+<link rel="alternate" hreflang="en" href="https://lunakeep.github.io/beta/">
+<link rel="alternate" hreflang="zh-Hant" href="https://lunakeep.github.io/zh/beta/">
+<link rel="alternate" hreflang="x-default" href="https://lunakeep.github.io/beta/">
+<link rel="icon" href="/favicon.ico?v=13a480dddd2e" sizes="any">
+<link rel="icon" type="image/png" sizes="64x64" href="/favicon.png?v=d68f01504b90">
+<link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png?v=7cc769013495">
+<link rel="stylesheet" href="/assets/style.css?v=ebcf501047b0">
+<link rel="stylesheet" href="/assets/beta.css?v=9281481b7af6">
+<script src="/assets/beta.js?v=39a2350268e0" defer></script>
+</head>
+<body>
+<div class="wrap">
+    <header class="site-header">
+        <a class="brand" href="/zh/">Luna Keep</a>
+        <nav aria-label="語言"><a href="/beta/" lang="en" hreflang="en" aria-label="Switch to English">English</a></nav>
+    </header>
+    <main class="doc">
+<h1>申請加入 Luna Keep 測試版</h1>
+<p class="beta-lead">搶先在上架前用 iPhone 試用 Luna Keep。花一兩分鐘告訴我們你現在怎麼記錄週期，名額開放時我們會寄 TestFlight 邀請給你。你的回答會直接影響我們接下來要做和改進的功能。</p>
+
+<div class="beta-notice">
+    <p>需要 iOS 26 以上的 iPhone。只有電子郵件必填，其他問題都可以略過。請勿填寫個人健康資料（例如週期日期、體溫或試紙結果）。</p>
+</div>
+
+<div class="beta-card">
+    <form class="beta-form" id="beta-form" novalidate>
+        <input type="checkbox" name="botcheck" class="beta-honeypot" tabindex="-1" autocomplete="off" aria-hidden="true">
+
+        <h2 class="beta-section">關於你</h2>
+
+        <div class="beta-field">
+            <label for="beta-email">電子郵件 <span class="beta-optional">（必填）</span></label>
+            <input id="beta-email" name="email" type="email" required maxlength="254" autocomplete="email" placeholder="you@example.com" data-label="Email">
+            <p class="beta-hint">TestFlight 邀請會寄到這個信箱。</p>
+        </div>
+
+        <div class="beta-field">
+            <label for="beta-apple-id">Apple 帳號（Apple ID）的電子郵件</label>
+            <input id="beta-apple-id" name="apple_id" type="email" maxlength="254" autocomplete="off" placeholder="和上面不同時才需要填" data-label="Apple Account email">
+            <p class="beta-hint">如果你的 Apple 帳號用的是另一個信箱，請填在這裡，方便我們對應你的邀請。</p>
+        </div>
+
+        <div class="beta-field">
+            <label for="beta-name">名字或暱稱</label>
+            <input id="beta-name" name="name" type="text" maxlength="120" autocomplete="nickname" placeholder="我們該怎麼稱呼你？" data-label="Name">
+        </div>
+
+        <fieldset class="beta-group">
+            <legend>你用的是哪一款 iPhone？</legend>
+            <label class="beta-choice"><input type="radio" name="iphone" value="iPhone 15 Pro or newer" data-label="iPhone"> iPhone 15 Pro 或更新機型（支援 Apple Intelligence）</label>
+            <label class="beta-choice"><input type="radio" name="iphone" value="Older iPhone on iOS 26" data-label="iPhone"> 較舊但已更新到 iOS 26 的 iPhone</label>
+            <label class="beta-choice"><input type="radio" name="iphone" value="Not sure" data-label="iPhone"> 不確定</label>
+        </fieldset>
+
+        <fieldset class="beta-group">
+            <legend>你有戴 Apple Watch 嗎？</legend>
+            <label class="beta-choice"><input type="radio" name="watch" value="Series 8 / Ultra or newer" data-label="Apple Watch"> 有，Series 8、Ultra 或更新機型（可量手腕溫度）</label>
+            <label class="beta-choice"><input type="radio" name="watch" value="Older model" data-label="Apple Watch"> 有，較舊的機型</label>
+            <label class="beta-choice"><input type="radio" name="watch" value="No" data-label="Apple Watch"> 沒有</label>
+        </fieldset>
+
+        <fieldset class="beta-group">
+            <legend>你會用哪種語言使用 Luna Keep？</legend>
+            <label class="beta-choice"><input type="radio" name="app_language" value="Traditional Chinese" data-label="App language"> 繁體中文</label>
+            <label class="beta-choice"><input type="radio" name="app_language" value="English" data-label="App language"> English</label>
+        </fieldset>
+
+        <h2 class="beta-section">你現在怎麼記錄</h2>
+        <fieldset class="beta-group">
+            <legend>你記錄週期的主要目的是什麼？<span class="beta-hint">可複選</span></legend>
+            <label class="beta-choice"><input type="checkbox" name="goal" value="Understand my body and cycle" data-label="Tracking goal"> 了解自己的身體與週期</label>
+            <label class="beta-choice"><input type="checkbox" name="goal" value="Trying to conceive" data-label="Tracking goal"> 備孕</label>
+            <label class="beta-choice"><input type="checkbox" name="goal" value="Avoiding pregnancy" data-label="Tracking goal"> 避免懷孕</label>
+            <label class="beta-choice"><input type="checkbox" name="goal" value="Managing a health condition" data-label="Tracking goal"> 管理健康狀況（例如多囊性卵巢、子宮內膜異位）</label>
+            <label class="beta-choice"><input type="checkbox" name="goal" value="Perimenopause or menopause" data-label="Tracking goal"> 更年期前後的變化</label>
+            <label class="beta-choice"><input type="checkbox" name="goal" value="Prefer not to say" data-label="Tracking goal"> 不想透露</label>
+        </fieldset>
+
+        <fieldset class="beta-group">
+            <legend>你現在用什麼方式記錄週期？<span class="beta-hint">可複選</span></legend>
+            <label class="beta-choice"><input type="checkbox" name="method" value="Apple Health Cycle Tracking" data-label="Current method"> Apple「健康」的週期追蹤</label>
+            <label class="beta-choice"><input type="checkbox" name="method" value="Another app" data-label="Current method"> 其他經期或排卵 App</label>
+            <label class="beta-choice"><input type="checkbox" name="method" value="Paper, calendar or spreadsheet" data-label="Current method"> 紙本、行事曆或試算表</label>
+            <label class="beta-choice"><input type="checkbox" name="method" value="Not really tracking" data-label="Current method"> 還沒有固定在記錄</label>
+        </fieldset>
+
+        <fieldset class="beta-group">
+            <legend>你用過哪些 App？<span class="beta-hint">可複選</span></legend>
+            <label class="beta-choice"><input type="checkbox" name="apps" value="Meiyou" data-label="Apps used"> 美柚</label>
+            <label class="beta-choice"><input type="checkbox" name="apps" value="Dayima" data-label="Apps used"> 大姨媽</label>
+            <label class="beta-choice"><input type="checkbox" name="apps" value="Flo" data-label="Apps used"> Flo</label>
+            <label class="beta-choice"><input type="checkbox" name="apps" value="Clue" data-label="Apps used"> Clue</label>
+            <label class="beta-choice"><input type="checkbox" name="apps" value="Premom" data-label="Apps used"> Premom</label>
+            <div class="beta-field beta-other">
+                <label for="beta-apps_other">其他 App</label>
+                <input id="beta-apps_other" name="apps_other" type="text" maxlength="300" placeholder="App 名稱" data-label="Other apps">
+            </div>
+        </fieldset>
+
+        <fieldset class="beta-group">
+            <legend>你會記錄、或想記錄哪些項目？<span class="beta-hint">可複選</span></legend>
+            <label class="beta-choice"><input type="checkbox" name="logs" value="Period dates and flow" data-label="Logs"> 經期日期與經血量</label>
+            <label class="beta-choice"><input type="checkbox" name="logs" value="Symptoms and mood" data-label="Logs"> 症狀與心情</label>
+            <label class="beta-choice"><input type="checkbox" name="logs" value="Basal body temperature" data-label="Logs"> 基礎體溫</label>
+            <label class="beta-choice"><input type="checkbox" name="logs" value="Ovulation (LH) tests" data-label="Logs"> 排卵（LH）試紙</label>
+            <label class="beta-choice"><input type="checkbox" name="logs" value="Cervical mucus" data-label="Logs"> 子宮頸黏液</label>
+            <label class="beta-choice"><input type="checkbox" name="logs" value="Apple Watch wrist temperature" data-label="Logs"> Apple Watch 手腕溫度</label>
+            <label class="beta-choice"><input type="checkbox" name="logs" value="Sleep or heart rate" data-label="Logs"> 睡眠或心率</label>
+        </fieldset>
+
+        <fieldset class="beta-group">
+            <legend>你現在的記錄方式，最困擾你的是什麼？<span class="beta-hint">可複選</span></legend>
+            <label class="beta-choice"><input type="checkbox" name="pain" value="Ads, upsells or subscriptions" data-label="Pain points"> 廣告、推銷或訂閱制</label>
+            <label class="beta-choice"><input type="checkbox" name="pain" value="Privacy: data on company servers" data-label="Pain points"> 擔心資料存在公司的伺服器上</label>
+            <label class="beta-choice"><input type="checkbox" name="pain" value="Cluttered or complicated" data-label="Pain points"> 介面太雜、太複雜</label>
+            <label class="beta-choice"><input type="checkbox" name="pain" value="Predictions feel inaccurate" data-label="Pain points"> 預測感覺不準</label>
+            <label class="beta-choice"><input type="checkbox" name="pain" value="Hard to read or compare LH strips" data-label="Pain points"> 排卵試紙很難判讀或比較</label>
+            <label class="beta-choice"><input type="checkbox" name="pain" value="Forget to log" data-label="Pain points"> 常常忘記記錄</label>
+            <label class="beta-choice"><input type="checkbox" name="pain" value="Poor Apple Health integration" data-label="Pain points"> 和 Apple「健康」整合得不好</label>
+            <label class="beta-choice"><input type="checkbox" name="pain" value="Hard to summarise for a doctor" data-label="Pain points"> 看診時很難整理給醫師看</label>
+            <div class="beta-field beta-other">
+                <label for="beta-pain_other">還有其他困擾嗎？</label>
+                <input id="beta-pain_other" name="pain_other" type="text" maxlength="300" placeholder="簡單寫幾個字就好" data-label="Other pain points">
+            </div>
+        </fieldset>
+
+        <h2 class="beta-section">你想試用的功能</h2>
+        <fieldset class="beta-group">
+            <legend>你最期待 Luna Keep 的哪些功能？<span class="beta-hint">可複選</span></legend>
+            <label class="beta-choice"><input type="checkbox" name="features" value="Cycle chart and trends" data-label="Interested features"> 週期圖表與跨週期趨勢</label>
+            <label class="beta-choice"><input type="checkbox" name="features" value="LH strip photo comparison" data-label="Interested features"> 排卵試紙照片對齊比較</label>
+            <label class="beta-choice"><input type="checkbox" name="features" value="Apple Health sync" data-label="Interested features"> 與 Apple「健康」同步</label>
+            <label class="beta-choice"><input type="checkbox" name="features" value="Daily summaries and cycle reviews" data-label="Interested features"> 每日摘要與週期回顧（在裝置上產生）</label>
+            <label class="beta-choice"><input type="checkbox" name="features" value="PDF summary for a doctor" data-label="Interested features"> 可以給醫師看的 PDF 摘要</label>
+            <label class="beta-choice"><input type="checkbox" name="features" value="Encrypted backups" data-label="Interested features"> 加密備份</label>
+            <label class="beta-choice"><input type="checkbox" name="features" value="App Lock" data-label="Interested features"> Face ID App 鎖定</label>
+        </fieldset>
+
+        <fieldset class="beta-group">
+            <legend>你預計多常打開 Luna Keep？</legend>
+            <label class="beta-choice"><input type="radio" name="frequency" value="Daily" data-label="Expected use"> 每天</label>
+            <label class="beta-choice"><input type="radio" name="frequency" value="A few times a week" data-label="Expected use"> 一週幾次</label>
+            <label class="beta-choice"><input type="radio" name="frequency" value="Around period or fertile window" data-label="Expected use"> 主要在經期或排卵期前後</label>
+            <label class="beta-choice"><input type="radio" name="frequency" value="Not sure" data-label="Expected use"> 還不確定</label>
+        </fieldset>
+
+        <div class="beta-field">
+            <label for="beta-notes">還有什麼想告訴我們的嗎？</label>
+            <textarea id="beta-notes" name="notes" rows="4" maxlength="2000" placeholder="點子、願望，或什麼會讓你想換 App……" data-label="Notes"></textarea>
+        </div>
+
+        <h2 class="beta-section">確認與同意</h2>
+
+        <fieldset class="beta-group beta-consent">
+            <legend class="beta-visually-hidden">同意事項</legend>
+            <label class="beta-choice"><input type="checkbox" name="ios_confirmed" value="Yes" required data-label="Has iOS 26+" data-consent> 我的 iPhone 已更新到 iOS 26 以上。 <span class="beta-optional">（必填）</span></label>
+            <label class="beta-choice"><input type="checkbox" name="beta_consent" value="Yes" required data-label="Beta invite consent" data-consent> 我同意接收 TestFlight 邀請與測試相關的電子郵件，包括不定期的意見回饋問題。 <span class="beta-optional">（必填）</span></label>
+            <label class="beta-choice"><input type="checkbox" name="news_consent" value="Yes" data-label="Product news consent" data-consent> 我也想收到 Luna Keep 的產品消息，例如 App Store 上架與新功能通知。我可以隨時取消訂閱。</label>
+        </fieldset>
+
+        <p class="beta-status" id="beta-status" role="status" aria-live="polite" hidden></p>
+
+        <button type="submit" class="beta-submit">申請加入測試版</button>
+    </form>
+    <noscript>
+        <p class="beta-status is-error" style="margin-top: 16px;">需要啟用 JavaScript 才能送出表單，也可以直接來信至 <a href="mailto:thecodingwombats@gmail.com">thecodingwombats@gmail.com</a>。</p>
+    </noscript>
+</div>
+
+<section class="beta-privacy" aria-labelledby="beta-privacy">
+    <h2 id="beta-privacy">我們如何使用你的回答</h2>
+    <p>你的回答會透過表單傳送服務寄到我們的信箱，只用於寄送 TestFlight 邀請與測試相關通知，以及改進 Luna Keep。如果你勾選接收產品消息，我們也會寄送 App Store 上架等消息給你，每封信都可以取消訂閱。</p>
+    <p>我們絕不出售或分享你的回答，也不會和你在 app 中記錄的任何內容結合。透過 TestFlight 加入測試後，Apple 會依 TestFlight 條款提供我們部分資訊，例如邀請用的電子郵件、安裝與使用次數、當機報告，以及你選擇送出的意見回饋。</p>
+    <p>如需刪除你的回答，請來信至 <a href="mailto:thecodingwombats@gmail.com">thecodingwombats@gmail.com</a>。</p>
+</section>
+
+<p><a href="/zh/">← 回到 Luna Keep</a></p>
+    </main>
+    <footer class="site-footer">
+        <span>© 2026 The Coding Wombats</span>
+    </footer>
+</div>
+</body>
+</html>
