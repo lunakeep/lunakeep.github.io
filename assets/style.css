@@ -133,6 +133,7 @@ a { color: var(--accent); text-decoration-thickness: 1px; text-underline-offset:
     text-wrap: pretty;
 }
 .hero-description p + p { margin-top: 10px; }
+.hero-description + .tagline { margin-top: 18px; }
 .pill {
     display: inline-block;
     margin-top: 26px;
